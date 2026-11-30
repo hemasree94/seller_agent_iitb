@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated datasets, evaluation logs, and experiment artifacts
+data/
+outputs/
+experiments/
+
+# Training-only models; keep only the deployed model and benchmark results
+models/*.joblib
+models/type_model_w*.json
+models/type_model_intents_w*.json

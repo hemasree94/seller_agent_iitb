@@ -1,0 +1,15 @@
+# The seller itself (myseller.py + agent/ + models/type_model.json) needs only the Python 3.9+ standard library.
+#
+# Demo UI (python demo/app.py)
+fastapi>=0.110
+uvicorn>=0.29
+#
+# Training and analysis (tools/train_type_model.py, tools/train_intent_model.py, tools/export_type_model.py)
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+joblib>=1.3
+#
+# Optional: the LLM parts (reply wording, agentic intent mode, live LLM buyers) call the Groq API with the
+# standard library only. Put GROQ_API_KEY=... in a .env file next to myseller.py (or set it in the environment);
+# GROQ_MODEL picks the model (default openai/gpt-oss-120b). Without a key everything falls back to rules.

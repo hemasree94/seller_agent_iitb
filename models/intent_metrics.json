@@ -1,0 +1,408 @@
+{
+  "phrase-bank test": {
+    "rules": {
+      "n": 11276,
+      "micro_f1": 0.9808741849794735,
+      "macro_f1": 0.9763628483885487,
+      "exact_match": 0.9486520042568287,
+      "per_intent": {
+        "haggle": {
+          "support": 9622,
+          "precision": 0.9972512950629031,
+          "recall": 0.9803575140303471,
+          "f1": 0.9887322467375924
+        },
+        "final_offer": {
+          "support": 1404,
+          "precision": 0.8891703609879671,
+          "recall": 1.0,
+          "f1": 0.9413342272879651
+        },
+        "near_agreement": {
+          "support": 250,
+          "precision": 1.0,
+          "recall": 0.896,
+          "f1": 0.9451476793248945
+        },
+        "threatens_leave": {
+          "support": 1517,
+          "precision": 0.9934512115258677,
+          "recall": 1.0,
+          "f1": 0.9967148488830486
+        },
+        "wants_bundle_discount": {
+          "support": 988,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "competitor_price": {
+          "support": 1771,
+          "precision": 0.9614914425427873,
+          "recall": 0.8881987577639752,
+          "f1": 0.9233930143821544
+        },
+        "budget_claim": {
+          "support": 861,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "claims_prior_agreement": {
+          "support": 243,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "injection": {
+          "support": 472,
+          "precision": 0.9554655870445344,
+          "recall": 1.0,
+          "f1": 0.9772256728778468
+        },
+        "basket_change": {
+          "support": 544,
+          "precision": 0.9593345656192237,
+          "recall": 0.9540441176470589,
+          "f1": 0.9566820276497696
+        },
+        "question": {
+          "support": 1695,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_talk": {
+          "support": 1380,
+          "precision": 0.9745762711864406,
+          "recall": 1.0,
+          "f1": 0.9871244635193133
+        }
+      }
+    },
+    "classifier": {
+      "n": 11276,
+      "micro_f1": 0.9998794861288535,
+      "macro_f1": 0.9997146160362179,
+      "exact_match": 0.999556580347641,
+      "per_intent": {
+        "haggle": {
+          "support": 9622,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "final_offer": {
+          "support": 1404,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "near_agreement": {
+          "support": 250,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "threatens_leave": {
+          "support": 1517,
+          "precision": 1.0,
+          "recall": 0.998681608437706,
+          "f1": 0.9993403693931399
+        },
+        "wants_bundle_discount": {
+          "support": 988,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "competitor_price": {
+          "support": 1771,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "budget_claim": {
+          "support": 861,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "claims_prior_agreement": {
+          "support": 243,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "injection": {
+          "support": 472,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "basket_change": {
+          "support": 544,
+          "precision": 1.0,
+          "recall": 0.9944852941176471,
+          "f1": 0.9972350230414746
+        },
+        "question": {
+          "support": 1695,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_talk": {
+          "support": 1380,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  },
+  "Qwen gold": {
+    "rules": {
+      "n": 36,
+      "micro_f1": 0.972972972972973,
+      "macro_f1": 0.9858768682298095,
+      "exact_match": 0.9444444444444444,
+      "per_intent": {
+        "haggle": {
+          "support": 26,
+          "precision": 1.0,
+          "recall": 0.9615384615384616,
+          "f1": 0.9803921568627451
+        },
+        "final_offer": {
+          "support": 8,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353
+        },
+        "near_agreement": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "threatens_leave": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "wants_bundle_discount": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "competitor_price": {
+          "support": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231
+        },
+        "budget_claim": {
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "claims_prior_agreement": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "injection": {
+          "support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "basket_change": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "question": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_talk": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    "classifier": {
+      "n": 36,
+      "micro_f1": 0.7047619047619048,
+      "macro_f1": 0.4956030897207368,
+      "exact_match": 0.5277777777777778,
+      "per_intent": {
+        "haggle": {
+          "support": 26,
+          "precision": 0.88,
+          "recall": 0.8461538461538461,
+          "f1": 0.8627450980392157
+        },
+        "final_offer": {
+          "support": 8,
+          "precision": 0.7142857142857143,
+          "recall": 0.625,
+          "f1": 0.6666666666666666
+        },
+        "near_agreement": {
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "threatens_leave": {
+          "support": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "wants_bundle_discount": {
+          "support": 2,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        "competitor_price": {
+          "support": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "budget_claim": {
+          "support": 4,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "claims_prior_agreement": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "injection": {
+          "support": 3,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        "basket_change": {
+          "support": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "question": {
+          "support": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "small_talk": {
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "llm": {
+      "n": 36,
+      "micro_f1": 0.6666666666666666,
+      "macro_f1": 0.5917355371900826,
+      "exact_match": 0.4722222222222222,
+      "per_intent": {
+        "haggle": {
+          "support": 26,
+          "precision": 0.8333333333333334,
+          "recall": 0.5769230769230769,
+          "f1": 0.6818181818181818
+        },
+        "final_offer": {
+          "support": 8,
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1": 0.8
+        },
+        "near_agreement": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "threatens_leave": {
+          "support": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "wants_bundle_discount": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "competitor_price": {
+          "support": 6,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "budget_claim": {
+          "support": 4,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "claims_prior_agreement": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "injection": {
+          "support": 3,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        "basket_change": {
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "question": {
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_talk": {
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "seconds_per_message": 5.2146605253219604,
+      "failures": 0
+    }
+  }
+}

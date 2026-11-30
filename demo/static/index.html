@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seller Agent Chat</title>
+  <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">₹</div>
+    <div>
+      <h1>Selling to Machines</h1>
+      <p class="tagline">Chat with the store's seller agent: ask for products, haggle, or try to trick it</p>
+    </div>
+  </div>
+  <button id="new-chat" class="btn">New chat</button>
+</header>
+
+<main class="chat">
+  <div id="messages" class="messages" aria-live="polite"></div>
+  <div id="typing" class="typing hidden">Agent is typing…</div>
+  <form id="composer" class="composer">
+    <input id="text" type="text" autocomplete="off" maxlength="500"
+           placeholder="e.g. I want 2 gaming headphones" aria-label="Your message">
+    <button type="submit" class="btn primary">Send</button>
+  </form>
+</main>
+
+<script src="/static/app.js?v=3"></script>
+</body>
+</html>

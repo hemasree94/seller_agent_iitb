@@ -1,0 +1,685 @@
+{
+  "features": [
+    "round",
+    "rounds_left",
+    "offer_ratio",
+    "offer_vs_floor",
+    "our_concession",
+    "n_offers",
+    "bid_ratio",
+    "gap",
+    "floor_ratio",
+    "buyer_concession",
+    "buyer_total_move",
+    "rounds_not_moved",
+    "bid_missing",
+    "bid_extra_lines",
+    "bid_qty_mismatch",
+    "bid_bad_line",
+    "n_lines",
+    "total_qty",
+    "buyer_text_len",
+    "offer_minus_floor",
+    "bid_minus_floor",
+    "bid_vs_floor_room",
+    "gap_over_room",
+    "gap_x_round",
+    "log_list_total",
+    "is_opening",
+    "int_haggle",
+    "int_final_offer",
+    "int_near_agreement",
+    "int_threatens_leave",
+    "int_wants_bundle_discount",
+    "int_competitor_price",
+    "int_budget_claim",
+    "int_claims_prior_agreement",
+    "int_injection",
+    "int_basket_change",
+    "int_question",
+    "int_small_talk"
+  ],
+  "classes": [
+    "accept",
+    "counter",
+    "walk_away"
+  ],
+  "best_by_macro_f1": "gboost",
+  "best_by_log_loss": "gboost",
+  "results": {
+    "baseline_always_counter": {
+      "test (all)": {
+        "n": 21222,
+        "accuracy": 0.9313919517481859,
+        "macro_f1": 0.32149246934062004,
+        "log_loss": 0.2874099161485782,
+        "recall_accept": 0.0,
+        "recall_counter": 1.0,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.0,
+        "precision_counter": 0.9313919517481859,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            0,
+            1115,
+            0
+          ],
+          [
+            0,
+            19766,
+            0
+          ],
+          [
+            0,
+            341,
+            0
+          ]
+        ]
+      },
+      "test: bots": {
+        "n": 10974,
+        "accuracy": 0.9293785310734464,
+        "macro_f1": 0.3211322596388482,
+        "log_loss": 0.2832370712638556,
+        "recall_accept": 0.0,
+        "recall_counter": 1.0,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.0,
+        "precision_counter": 0.9293785310734464,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            0,
+            689,
+            0
+          ],
+          [
+            0,
+            10199,
+            0
+          ],
+          [
+            0,
+            86,
+            0
+          ]
+        ]
+      },
+      "test: phrasebank": {
+        "n": 10248,
+        "accuracy": 0.9335480093676815,
+        "macro_f1": 0.3218773656320969,
+        "log_loss": 0.29187837826459556,
+        "recall_accept": 0.0,
+        "recall_counter": 1.0,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.0,
+        "precision_counter": 0.9335480093676815,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            0,
+            426,
+            0
+          ],
+          [
+            0,
+            9567,
+            0
+          ],
+          [
+            0,
+            255,
+            0
+          ]
+        ]
+      },
+      "held-out: agentic LLM": {
+        "n": 38,
+        "accuracy": 0.9736842105263158,
+        "macro_f1": 0.3288888888888889,
+        "log_loss": 0.17978452815868548,
+        "recall_accept": 0.0,
+        "recall_counter": 1.0,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.0,
+        "precision_counter": 0.9736842105263158,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            37,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "logreg": {
+      "test (all)": {
+        "n": 21222,
+        "accuracy": 0.9626331165771369,
+        "macro_f1": 0.5946117896490153,
+        "log_loss": 0.13093518476311164,
+        "recall_accept": 0.7757847533632287,
+        "recall_counter": 0.9896792471921482,
+        "recall_walk_away": 0.005865102639296188,
+        "precision_accept": 0.8091674462114126,
+        "precision_counter": 0.9712526686857653,
+        "precision_walk_away": 0.16666666666666666,
+        "confusion": [
+          [
+            865,
+            250,
+            0
+          ],
+          [
+            194,
+            19562,
+            10
+          ],
+          [
+            10,
+            329,
+            2
+          ]
+        ]
+      },
+      "test: bots": {
+        "n": 10974,
+        "accuracy": 0.9844177145981411,
+        "macro_f1": 0.6429954077764816,
+        "log_loss": 0.06752237121172623,
+        "recall_accept": 0.9404934687953556,
+        "recall_counter": 0.995685851554074,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.9337175792507204,
+        "precision_counter": 0.9881288313710227,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            648,
+            41,
+            0
+          ],
+          [
+            41,
+            10155,
+            3
+          ],
+          [
+            5,
+            81,
+            0
+          ]
+        ]
+      },
+      "test: phrasebank": {
+        "n": 10248,
+        "accuracy": 0.9393052302888368,
+        "macro_f1": 0.5084069509937708,
+        "log_loss": 0.19884035805672054,
+        "recall_accept": 0.5093896713615024,
+        "recall_counter": 0.9832758440472458,
+        "recall_walk_away": 0.00784313725490196,
+        "precision_accept": 0.5786666666666667,
+        "precision_counter": 0.9536699107866992,
+        "precision_walk_away": 0.2222222222222222,
+        "confusion": [
+          [
+            217,
+            209,
+            0
+          ],
+          [
+            153,
+            9407,
+            7
+          ],
+          [
+            5,
+            248,
+            2
+          ]
+        ]
+      },
+      "held-out: agentic LLM": {
+        "n": 38,
+        "accuracy": 0.8157894736842105,
+        "macro_f1": 0.2995169082125604,
+        "log_loss": 0.43381754796654376,
+        "recall_accept": 0.0,
+        "recall_counter": 0.8378378378378378,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.0,
+        "precision_counter": 0.96875,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            31,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "train_seconds": 1.8
+    },
+    "logreg_balanced": {
+      "test (all)": {
+        "n": 21222,
+        "accuracy": 0.7423899726698708,
+        "macro_f1": 0.5298364463524262,
+        "log_loss": 0.5786249126174073,
+        "recall_accept": 0.9399103139013453,
+        "recall_counter": 0.7323181220277244,
+        "recall_walk_away": 0.6803519061583577,
+        "precision_accept": 0.49857278782112274,
+        "precision_counter": 0.993002675447623,
+        "precision_walk_away": 0.051067576491305305,
+        "confusion": [
+          [
+            1048,
+            23,
+            44
+          ],
+          [
+            1024,
+            14475,
+            4267
+          ],
+          [
+            30,
+            79,
+            232
+          ]
+        ]
+      },
+      "test: bots": {
+        "n": 10974,
+        "accuracy": 0.7983415345361764,
+        "macro_f1": 0.582983741403116,
+        "log_loss": 0.44300626519440106,
+        "recall_accept": 1.0,
+        "recall_counter": 0.784586724188646,
+        "recall_walk_away": 0.813953488372093,
+        "precision_accept": 0.6676356589147286,
+        "precision_counter": 0.9987518721917125,
+        "precision_walk_away": 0.03626943005181347,
+        "confusion": [
+          [
+            689,
+            0,
+            0
+          ],
+          [
+            337,
+            8002,
+            1860
+          ],
+          [
+            6,
+            10,
+            70
+          ]
+        ]
+      },
+      "test: phrasebank": {
+        "n": 10248,
+        "accuracy": 0.6824746291959407,
+        "macro_f1": 0.46514052485427637,
+        "log_loss": 0.7238512042665166,
+        "recall_accept": 0.8427230046948356,
+        "recall_counter": 0.6765966342636145,
+        "recall_walk_away": 0.6352941176470588,
+        "precision_accept": 0.3355140186915888,
+        "precision_counter": 0.985986290936786,
+        "precision_walk_away": 0.06199770378874857,
+        "confusion": [
+          [
+            359,
+            23,
+            44
+          ],
+          [
+            687,
+            6473,
+            2407
+          ],
+          [
+            24,
+            69,
+            162
+          ]
+        ]
+      },
+      "held-out: agentic LLM": {
+        "n": 38,
+        "accuracy": 0.4473684210526316,
+        "macro_f1": 0.29649595687331537,
+        "log_loss": 2.521340178070983,
+        "recall_accept": 0.0,
+        "recall_counter": 0.43243243243243246,
+        "recall_walk_away": 1.0,
+        "precision_accept": 0.0,
+        "precision_counter": 1.0,
+        "precision_walk_away": 0.16666666666666666,
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            16,
+            5
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "train_seconds": 2.0
+    },
+    "gboost": {
+      "test (all)": {
+        "n": 21222,
+        "accuracy": 0.9696541325040052,
+        "macro_f1": 0.7053454398073051,
+        "log_loss": 0.09117263363308212,
+        "recall_accept": 0.8071748878923767,
+        "recall_counter": 0.9922088434685824,
+        "recall_walk_away": 0.1935483870967742,
+        "precision_accept": 0.8946322067594433,
+        "precision_counter": 0.9761584789209099,
+        "precision_walk_away": 0.528,
+        "confusion": [
+          [
+            900,
+            212,
+            3
+          ],
+          [
+            98,
+            19612,
+            56
+          ],
+          [
+            8,
+            267,
+            66
+          ]
+        ]
+      },
+      "test: bots": {
+        "n": 10974,
+        "accuracy": 0.9899763076362311,
+        "macro_f1": 0.8264823037302165,
+        "log_loss": 0.023600080720446455,
+        "recall_accept": 0.9825834542815675,
+        "recall_counter": 0.9947053632709089,
+        "recall_walk_away": 0.4883720930232558,
+        "precision_accept": 0.9685264663805436,
+        "precision_counter": 0.9949980384464496,
+        "precision_walk_away": 0.5316455696202531,
+        "confusion": [
+          [
+            677,
+            11,
+            1
+          ],
+          [
+            18,
+            10145,
+            36
+          ],
+          [
+            4,
+            40,
+            42
+          ]
+        ]
+      },
+      "test: phrasebank": {
+        "n": 10248,
+        "accuracy": 0.9478922716627635,
+        "macro_f1": 0.5802656791090709,
+        "log_loss": 0.16353223508343961,
+        "recall_accept": 0.5234741784037559,
+        "recall_counter": 0.9895474025295286,
+        "recall_walk_away": 0.09411764705882353,
+        "precision_accept": 0.7263843648208469,
+        "precision_counter": 0.9567458312278929,
+        "precision_walk_away": 0.5217391304347826,
+        "confusion": [
+          [
+            223,
+            201,
+            2
+          ],
+          [
+            80,
+            9467,
+            20
+          ],
+          [
+            4,
+            227,
+            24
+          ]
+        ]
+      },
+      "held-out: agentic LLM": {
+        "n": 38,
+        "accuracy": 0.9473684210526315,
+        "macro_f1": 0.32432432432432434,
+        "log_loss": 0.12929966409529803,
+        "recall_accept": 0.0,
+        "recall_counter": 0.972972972972973,
+        "recall_walk_away": 0.0,
+        "precision_accept": 0.0,
+        "precision_counter": 0.972972972972973,
+        "precision_walk_away": 0.0,
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            36,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "train_seconds": 2.2
+    },
+    "gboost_balanced": {
+      "test (all)": {
+        "n": 21222,
+        "accuracy": 0.881066817453586,
+        "macro_f1": 0.6275024022538791,
+        "log_loss": 0.28387598136288933,
+        "recall_accept": 0.9399103139013453,
+        "recall_counter": 0.8803500961246585,
+        "recall_walk_away": 0.7302052785923754,
+        "precision_accept": 0.6026451983898793,
+        "precision_counter": 0.9943996799817132,
+        "precision_walk_away": 0.12550403225806453,
+        "confusion": [
+          [
+            1048,
+            29,
+            38
+          ],
+          [
+            668,
+            17401,
+            1697
+          ],
+          [
+            23,
+            69,
+            249
+          ]
+        ]
+      },
+      "test: bots": {
+        "n": 10974,
+        "accuracy": 0.978494623655914,
+        "macro_f1": 0.8224852900460625,
+        "log_loss": 0.0966434186103622,
+        "recall_accept": 0.9912917271407837,
+        "recall_counter": 0.9776448671438376,
+        "recall_walk_away": 0.9767441860465116,
+        "precision_accept": 0.8722860791826309,
+        "precision_counter": 0.9998997192137986,
+        "precision_walk_away": 0.3835616438356164,
+        "confusion": [
+          [
+            683,
+            1,
+            5
+          ],
+          [
+            98,
+            9971,
+            130
+          ],
+          [
+            2,
+            0,
+            84
+          ]
+        ]
+      },
+      "test: phrasebank": {
+        "n": 10248,
+        "accuracy": 0.7767369242779079,
+        "macro_f1": 0.5202990590003241,
+        "log_loss": 0.48437267765936004,
+        "recall_accept": 0.8568075117370892,
+        "recall_counter": 0.776627992056026,
+        "recall_walk_away": 0.6470588235294118,
+        "precision_accept": 0.3817991631799163,
+        "precision_counter": 0.9871130596519198,
+        "precision_walk_away": 0.09348441926345609,
+        "confusion": [
+          [
+            365,
+            28,
+            33
+          ],
+          [
+            570,
+            7430,
+            1567
+          ],
+          [
+            21,
+            69,
+            165
+          ]
+        ]
+      },
+      "held-out: agentic LLM": {
+        "n": 38,
+        "accuracy": 0.6842105263157895,
+        "macro_f1": 0.37992831541218636,
+        "log_loss": 0.6246938413641691,
+        "recall_accept": 0.0,
+        "recall_counter": 0.6756756756756757,
+        "recall_walk_away": 1.0,
+        "precision_accept": 0.0,
+        "precision_counter": 1.0,
+        "precision_walk_away": 0.2,
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            25,
+            4
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "train_seconds": 4.4
+    }
+  },
+  "feature_importance": {
+    "gap": 0.24246554844736212,
+    "round": 0.16045953053426942,
+    "buyer_total_move": 0.10990600712531233,
+    "offer_vs_floor": 0.07187777561616078,
+    "buyer_concession": 0.047784990416698,
+    "gap_x_round": 0.03181314501545688,
+    "buyer_text_len": 0.023104117669150992,
+    "int_threatens_leave": 0.017037622091415423,
+    "bid_ratio": 0.015835730977899327,
+    "rounds_not_moved": 0.01337465186362119,
+    "rounds_left": 0.01281048037434481,
+    "bid_bad_line": 0.009853129193084639,
+    "offer_ratio": 0.00965555049938982,
+    "gap_over_room": 0.009035333825254455,
+    "our_concession": 0.008939302880139851,
+    "log_list_total": 0.005026132727675381,
+    "bid_vs_floor_room": 0.004658466774116003,
+    "offer_minus_floor": 0.00414459050657386,
+    "int_injection": 0.003551334662921346,
+    "int_haggle": 0.0034153675990266454,
+    "int_claims_prior_agreement": 0.002457395553953893,
+    "int_budget_claim": 0.002405991966023683,
+    "bid_minus_floor": 0.001994922283073334,
+    "int_competitor_price": 0.0017857926000140651,
+    "floor_ratio": 0.0017675321895668228,
+    "total_qty": 0.0011566979789581582,
+    "n_lines": 0.0006531526118952838,
+    "int_wants_bundle_discount": 0.000562004782151293,
+    "int_final_offer": 0.00039011610791358137,
+    "bid_qty_mismatch": 0.0002448324225408083,
+    "int_near_agreement": 0.00018746878150077695,
+    "int_small_talk": 0.00017803218189127445,
+    "n_offers": 0.0,
+    "bid_missing": 0.0,
+    "is_opening": 0.0,
+    "bid_extra_lines": -2.2129406060315365e-05,
+    "int_basket_change": -0.00044152871288797674,
+    "int_question": -0.0013941973214349757
+  }
+}

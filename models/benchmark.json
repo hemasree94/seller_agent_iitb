@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "buyers": "3 starter bots (default run, seed 0)",
+      "seller": "our seller",
+      "score": 52.60653427083437,
+      "deal_rate": 0.7714285714285715,
+      "feasible_deal_rate": 1.0,
+      "margin_kept": 0.6834797652392111,
+      "value": 0.5272558188988199,
+      "deadlocks": 1,
+      "policy": 0,
+      "truth": 0,
+      "latency_ms": 43.02478865227128
+    },
+    {
+      "buyers": "3 starter bots (default run, seed 0)",
+      "seller": "starter baseline",
+      "score": 48.48999517099441,
+      "deal_rate": 0.7571428571428571,
+      "feasible_deal_rate": 0.9814814814814815,
+      "margin_kept": 0.6734527664093601,
+      "value": 0.5098999517099441,
+      "deadlocks": 21,
+      "policy": 0,
+      "truth": 0,
+      "latency_ms": 0.007932436434278115
+    },
+    {
+      "buyers": "12 LLM-style personas (unseen seed 11)",
+      "seller": "our seller",
+      "score": 41.33814156350767,
+      "deal_rate": 0.655,
+      "feasible_deal_rate": 0.8828828828828829,
+      "margin_kept": 0.6692619281427179,
+      "value": 0.4171314156350767,
+      "deadlocks": 9,
+      "policy": 0,
+      "truth": 0,
+      "latency_ms": 51.433852080732855
+    },
+    {
+      "buyers": "12 LLM-style personas (unseen seed 11)",
+      "seller": "starter baseline",
+      "score": 41.40665039054955,
+      "deal_rate": 0.6766666666666666,
+      "feasible_deal_rate": 0.9144144144144144,
+      "margin_kept": 0.6328569023233923,
+      "value": 0.42823317057216215,
+      "deadlocks": 34,
+      "policy": 0,
+      "truth": 0,
+      "latency_ms": 0.006799479653685858
+    }
+  ],
+  "note": "The hidden leaderboard buyers are LLM agents; the LLM-style personas are our closest local stand-in. The seeds reported here (0 and 11) were not used for tuning."
+}
